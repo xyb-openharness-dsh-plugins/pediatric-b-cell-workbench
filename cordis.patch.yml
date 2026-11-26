@@ -1,0 +1,5 @@
+- insert:
+    - id: pediatric-b-cell-main
+      name: "@xyb-community/pediatric-b-cell-workbench"
+      config:
+        root: !!js dshHomePath('pediatric-b-cell')
